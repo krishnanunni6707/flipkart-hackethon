@@ -1,0 +1,13 @@
+train: /home/krishnanunni/flipkart_hackethon/helmet_dataset/train
+val: /home/krishnanunni/flipkart_hackethon/helmet_dataset/test
+test: /home/krishnanunni/flipkart_hackethon/helmet_dataset/test
+
+nc: 2
+names: ['helmet', 'no-helmet']
+
+roboflow:
+  workspace: pedro-gabriel
+  project: helmet-motorcycle
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/pedro-gabriel/helmet-motorcycle/dataset/1
